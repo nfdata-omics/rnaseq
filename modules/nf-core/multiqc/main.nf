@@ -1,7 +1,7 @@
 process MULTIQC {
     label 'process_single'
 
-    container "docker.io/nfdata/omics_pipeline_reporter:v1.35.p1"
+    container "docker.io/nfdata/omics_pipeline_reporter:v1.35.p2"
 
     input:
     path  multiqc_files, stageAs: "?/*"
